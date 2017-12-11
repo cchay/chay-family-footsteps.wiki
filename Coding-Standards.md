@@ -1,4 +1,4 @@
 # General
 
 # Classes
-Do not access properties of objects directly.  Must use getters and setters.
+Use private member variables (properties) using the "__" prefix.  Use getters and setters to access these vars.
